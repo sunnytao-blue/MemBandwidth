@@ -1,0 +1,6 @@
+# GPU 显存带宽测试所需（根据 CUDA 版本选择其一）：
+#   CUDA 12.x → cupy-cuda12x
+#   CUDA 11.x → cupy-cuda11x
+# 仅测试系统内存则无需安装任何第三方包
+
+cupy-cuda12x
